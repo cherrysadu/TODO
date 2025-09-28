@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Todo App</title>
+
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"/>
+  
+  <!-- Font Awesome 5 -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+    integrity="sha512-dym3XmKCuDJ0K+ZMd4dFLttcoy/h4oLdVmJ0YJh8T8LrqYHPRUp36W5JbZABDQOt7P9AQcZlU98cGvN57NhYXA=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <style>
+    body {
+      background-color: #f9fbfe;
+    }
+    .todos-heading {
+      text-align: center;
+      font-family: "Roboto";
+      font-size: 46px;
+      font-weight: 500;
+      margin-top: 20px;
+    }
+    .todo-user-input {
+      width: 100%;
+      padding: 15px;
+      margin-top: 10px;
+      border: 1px solid #e4e7eb;
+      border-radius: 10px;
+    }
+    .button {
+      background-color: #4c63b6;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      padding: 8px 20px;
+      margin: 20px 0;
+    }
+    .todo-section-heading {
+      font-family: "Roboto";
+      font-size: 32px;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+    .todo-item-container {
+      margin-top: 15px;
+    }
+    .label-container {
+      background-color: #e6f6ff;
+      border-left: 5px solid #096f92;
+      border-radius: 4px;
+      padding: 10px;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .checkbox-input {
+      width: 20px;
+      height: 20px;
+      margin-right: 12px;
+    }
+    .checkbox-label {
+      font-size: 16px;
+      margin: 0;
+      flex-grow: 1;
+    }
+    .delete-icon {
+      cursor: pointer;
+      color: red;
+      font-size: 24px;
+    }
+    .checked {
+      text-decoration: line-through;
+    }
+    /* Responsive Design */
+@media (max-width: 768px) {
+  .todos-heading {
+    font-size: 32px;
+  }
+  .todo-section-heading {
+    font-size: 24px;
+  }
+  .checkbox-label {
+    font-size: 14px;
+  }
+  .delete-icon {
+    font-size: 20px;
+  }
+  .button {
+    font-size: 16px;
+    padding: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .label-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .delete-icon {
+    align-self: flex-end;
+    margin-top: 8px;
+  }
+}
+
+  </style>
+</head>
+<body>
+  <div class="container mt-4">
+    <h1 class="todos-heading">Todo App</h1>
+    <input type="text" id="todoUserInput" class="todo-user-input" placeholder="What needs to be done?" />
+    <button class="button" id="addTodoButton">Add</button><br><br>
+
+    <h2 class="todo-section-heading">My <span style="font-weight: 500;">Tasks</span></h2>
+    <ul class="list-unstyled" id="todoItemsContainer"></ul>
+    <button class="button" id="saveTodoButton">Save</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
